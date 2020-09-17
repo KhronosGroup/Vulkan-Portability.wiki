@@ -4,7 +4,7 @@ AFA = Apple Feedback Assistant
 
 Description | AFA ID# | AFA Submitter | Resolution
 | :--- | :---: | :---: | :--- |
-| MSL support array sizing using shader specialization constants |  | @billhollings | |
+| MSL support array sizing using shader specialization constants | FB8706147 | @billhollings | |
 | Support VK_PRESENT_MODE_MAILBOX_KHR. If GPU control is required | FB5669805 | @cdavis5e | |
 | Support LOD bias attributes on sampler descriptors | FB5362436 | @cdavis5e | |
 | Interop between 3D textures and 2D array textures | FB5676200 | @cdavis5e | |
